@@ -10,8 +10,7 @@ This documentation contains user guides, troubleshooting information, and select
 
 New to MXPNP?
 
-- Installation
-- First Launch
+- [Installation and First Launch](Installation-and-First-Launch)
 - Basic Machine Setup
 - First Production Run
 
