@@ -65,7 +65,7 @@ MXPNP explores a different trade-off. It deliberately constrains some choices, m
 
 ## Project Status
 
-MXPNP documentation currently follows the **0.0.1 Preview** release. Some features and documentation may change between preview versions.
+This documentation tracks the current MXPNP Preview release. Some features and documentation may change between preview versions.
 
 ## Contact
 
