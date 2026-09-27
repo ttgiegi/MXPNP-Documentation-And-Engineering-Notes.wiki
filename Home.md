@@ -51,6 +51,18 @@ Common problems and diagnostic information.
 - Production
 - Authorization
 
+## OpenPnP as a Reference
+
+MXPNP grew out of the author's long-term experience building custom pick-and-place machines with OpenPnP, beginning around the OpenPnP 1.0 era. That work made clear both the value of OpenPnP's flexibility and the practical amount of configuration and system-level reasoning it asks of the machine builder.
+
+OpenPnP remains an important reference and learning resource. Its configurability supports a broad range of hardware and unusual machine designs, and its architecture and computer-vision capabilities show how real pick-and-place problems can be decomposed in a general-purpose system. This complexity is a consequence of that goal, not a defect.
+
+MXPNP explores a different trade-off. It deliberately constrains some choices, moves selected system-level reasoning into the software, and aims to reduce the cognitive burden for machine operators and users. It is not intended to replace OpenPnP's generality.
+
+- [OpenPnP Project](https://github.com/openpnp/openpnp)
+- [OpenPnP Documentation](https://github.com/openpnp/openpnp/wiki)
+- [OpenPnP Website](https://openpnp.org/)
+
 ## Project Status
 
 MXPNP documentation currently follows the **0.0.1 Preview** release. Some features and documentation may change between preview versions.
