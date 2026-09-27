@@ -22,7 +22,10 @@ New to MXPNP?
   - [Device Settings](Device-Settings)
 - Board & Placement
 - Parts & Feeders
+  - [Component Library](Component-Library)
+  - [Feeders](Feeders)
 - Nozzles
+  - [Nozzle and Nozzle Tip](Nozzle-and-Nozzle-Tip)
 - Cameras & Vision
   - [Camera Configuration](Camera-Configuration)
 - Calibration
