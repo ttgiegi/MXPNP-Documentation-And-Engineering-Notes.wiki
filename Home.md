@@ -12,7 +12,7 @@ New to MXPNP?
 
 - [Installation and First Launch](Installation-and-First-Launch)
 - [Basic Machine Operation](Basic-Machine-Operation)
-- First Production Run
+- [First Production Run](First-Production-Run)
 
 ## User Guide
 
