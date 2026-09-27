@@ -18,11 +18,15 @@ New to MXPNP?
 
 - Main Interface
 - Machine Configuration
+  - [Communication Configuration](Communication-Configuration)
+  - [Device Settings](Device-Settings)
 - Board & Placement
 - Parts & Feeders
 - Nozzles
 - Cameras & Vision
+  - [Camera Configuration](Camera-Configuration)
 - Calibration
+  - [Calibration Center](Calibration-Center)
 - Production
 - Recovery & Troubleshooting
 
