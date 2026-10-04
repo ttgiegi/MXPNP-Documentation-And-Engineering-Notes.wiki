@@ -1,5 +1,14 @@
 # MXPNP Documentation
 
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ttgiegi/MXPNP-Documentation-And-Engineering-Notes/raw/main/branding/c02/mxpnp-white.svg">
+    <img src="https://github.com/ttgiegi/MXPNP-Documentation-And-Engineering-Notes/raw/main/branding/c02/mxpnp.svg" alt="MXPNP — by MX TECH / 萌新科技" width="480">
+  </picture>
+</p>
+
+[Official C02 SVG assets](https://github.com/ttgiegi/MXPNP-Documentation-And-Engineering-Notes/tree/main/branding/c02)
+
 Welcome to the MXPNP documentation.
 
 MXPNP is a self-developed desktop pick-and-place platform designed around an integrated machine, automated calibration, and a controlled production workflow.
