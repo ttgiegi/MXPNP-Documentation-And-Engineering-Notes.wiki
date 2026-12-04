@@ -28,9 +28,9 @@ The machine finds the center of the target. It then repeatedly picks the target 
 
 <img width="426" height="240" alt="Precision Calibration motion" src="https://github.com/user-attachments/assets/649d83c8-671e-4bf0-bef1-ebd15180cc84" />
 
-<img width="783" height="442" alt="Nozzle Tip configuration" src="https://github.com/user-attachments/assets/790b4820-763f-422a-aa17-d8b862fdd82f" />
-
 ## Nozzle Tip Configuration
+
+<img width="783" height="442" alt="Nozzle Tip configuration" src="https://github.com/user-attachments/assets/790b4820-763f-422a-aa17-d8b862fdd82f" />
 
 Use the Nozzle Tip page to assign a clear name to each Tip. For Tip Runout Calibration, the Tip diameter must also be entered.
 
