@@ -16,13 +16,17 @@ The configuration also controls whether Tip changes are performed manually or au
 
 Depending on the active configuration, Tip changes can be performed manually or automatically. Automatic Tip changes require a configured Tip Bank and a valid motion sequence for the installed hardware.
 
-<img width="530" height="524" alt="Precision offset calibration" src="https://github.com/user-attachments/assets/2f167dec-6a70-4bfe-9049-3665a64a5e24" />
+<img width="482" height="201" alt="Precision Calibration" src="https://github.com/user-attachments/assets/1debe999-b5c2-4c71-a49f-a322b8e278f4" />
 
-## Precision Offset Calibration
+## Precision Calibration
 
-Precision Offset Calibration is a frequently useful function. Prepare a circular calibration object, then allow the nozzle to repeatedly pick up and place the object. MXPNP averages the measured offsets over multiple cycles and applies a correction to improve placement accuracy.
+Precision Calibration uses vision and a calibration target to measure the selected nozzle's Head Offset at relatively high accuracy. That offset is an important part of the final placement result, so it is worth calibrating automatically.
 
-The user interface contains the execution steps for this calibration. Refer to the on-screen guidance when running it.
+Place a thin circular target of known diameter in the Mark camera's field of view. The target needs to be loose enough for the nozzle to pick up. Enter **Target Z (Nozzle)** — this calibration height is usually a negative coordinate — and the measured **Target Diameter**, then select **Start Calibration**.
+
+The machine finds the center of the target. It then repeatedly picks the target up, rotates it 180 degrees, puts it back down, and measures the center again. After several cycles it reports an offset correction. Review the result and save it yourself with **Apply & Save** to finish the calibration. The software does not save the result silently.
+
+<img width="426" height="240" alt="Precision Calibration motion" src="https://github.com/user-attachments/assets/649d83c8-671e-4bf0-bef1-ebd15180cc84" />
 
 <img width="783" height="442" alt="Nozzle Tip configuration" src="https://github.com/user-attachments/assets/790b4820-763f-422a-aa17-d8b862fdd82f" />
 
