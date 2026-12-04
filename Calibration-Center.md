@@ -1,47 +1,52 @@
+<img width="960" height="516" alt="Calibration Center" src="https://github.com/user-attachments/assets/08e38b58-5b44-4b71-91c2-f0abb4193731" />
+
 ## Overview
 
-MXPNP provides guided, workflow-based calibration features. Some are experimental or optional, so this page documents only the selected functions most relevant to a typical setup. Calibration results must always be saved explicitly; unsaved results are not persisted.
+Most of MXPNP's calibration functions are gathered in the Calibration Center. Each available item is a card, and the card itself explains how to perform that calibration. This page does not repeat those step-by-step instructions.
 
-<img width="544" height="961" alt="Calibration Center overview" src="https://github.com/user-attachments/assets/6808796d-1e14-4526-9579-d1aeb8639274" />
+After a machine is assembled, a few calibrations are required before vision can be relied on. Those items are described below.
 
-## Traditional Camera Calibration
+<img width="758" height="350" alt="Image orientation" src="https://github.com/user-attachments/assets/6fb22db0-6c29-4493-9787-5a318389d6f7" />
 
-Traditional Camera Calibration primarily adapts a camera to its physical installation orientation. Use it to align the calibrated camera image with MXPNP's coordinate convention. Official MXPNP hardware does not normally require camera-orientation adjustment.
+## Image orientation
 
-This calibration uses a chessboard target and the interface guides the process. Its purpose is to remove lens distortion. Official MXPNP hardware normally uses low-distortion lenses. Support for large-distortion and fisheye lenses is experimental because they are not part of the officially defined hardware combination; successful results are not guaranteed.
+Vision recognition depends on an image orientation that matches the machine's coordinate convention. If the orientation is wrong, visual compensation is applied in the wrong direction. This is a required baseline calibration.
 
-<img width="692" height="685" alt="Units-per-Pixel calibration" src="https://github.com/user-attachments/assets/4cde1c94-7821-4656-957e-c7d52e0483ea" />
+<img width="755" height="520" alt="Work-plane UPP" src="https://github.com/user-attachments/assets/d5573b5c-c22c-48f9-9ef9-48da7489686e" />
 
-## Units-per-Pixel Calibration
+## Work-plane UPP
 
-Units-per-Pixel (UPP) calibration connects the pixel coordinate system to the physical machine coordinate system. Its accuracy directly affects the accuracy of visual compensation.
+Work-plane UPP is also required. It tells the system how to convert between pixel measurements and physical distance. Calibrate it for both the Mark camera and the Parts camera.
 
-MXPNP can estimate UPP automatically from a plain rectangular calibration object, such as a white ceramic tile. However, a chessboard target is strongly recommended because it provides a substantially higher detection success rate and more stable results.
+Two modes are supported:
 
-Place the chessboard on the target working plane before starting. UPP depends on both camera position and capture position, so calibration must be performed at the real working plane. Enter the number of inner-corner rows and columns, along with the square spacing, then select **Start**. The system captures the image and calculates the result automatically.
+- Capture a rectangular calibration object of a known size, then derive the scale from that recognition.
+- Capture a checkerboard with a known grid spacing, then derive the scale from the grid.
 
-## Optional and Experimental Calibration
+The Parts camera also has a thickness compensation for the calibration object. Use it so the object's surface sits on the camera's focal plane during calibration. For the Mark camera, calibrate on the main working plane.
 
-White Balance Calibration is optional and requires a gray card. It is generally not recommended for normal setups.
+This calibration affects vision accuracy. A dedicated checkerboard is strongly recommended.
 
-Advanced Plane Calibration is currently experimental.
+<img width="759" height="534" alt="Bottom camera work-plane Z" src="https://github.com/user-attachments/assets/aea4c800-a56b-4ffb-9dbe-d8517d47821f" />
 
-<img width="740" height="450" alt="Part camera focal-plane search" src="https://github.com/user-attachments/assets/0d6cb7d2-5120-45e5-a510-131da813084d" />
+## Bottom camera work-plane Z
 
-## Part Camera Focal-Plane Search
+This card runs a focal-plane search. The search estimates the sharpest working plane of the Parts camera and helps you set that plane. It is not required, but it is recommended.
 
-Camera Focal-Plane Search automatically identifies the best imaging plane for the Part camera. Using the resulting position as the Part camera's working position is the currently recommended approach.
+Before you start, mount an object on the nozzle that the camera can photograph with clear detail. A search that uses only the bare nozzle often does not find the best sharpness.
 
-## Automated Diagnostics
+<img width="748" height="607" alt="Settle and capture diagnostics" src="https://github.com/user-attachments/assets/0611f096-8065-4a9a-b4a7-a8146d7bf4ee" />
 
-Backlash Calibration uses a fixed visual target on the machine to test backlash automatically and recommends whether the result should be applied. Because the workflow is largely automated, no detailed manual procedure is included here.
+## Settle & Capture Diagnostics
 
-X/Y Motion Capability Diagnostics are intended to explore the practical limits of the mechanical system and motion controller. Typical users do not need to use this feature.
+This diagnostic evaluates how long to wait after motion, and which strategy should decide that the image is stable enough to capture. It affects the machine's capture cycle time and can be adjusted to suit the machine.
 
-Stable Acquisition Diagnostics compares camera frames after motion and automatically suggests an appropriate stability-detection strategy. This is also a mostly automated function.
+## Other functions
 
-<img width="712" height="529" alt="Calibration guidance and result saving" src="https://github.com/user-attachments/assets/318b133b-c1d8-44c2-b562-a2d25abace1b" />
+Other Calibration Center functions that are not described here are usually not required. Explore them if you are interested.
 
-## Save Results and In-App Guidance
+Checkerboard distortion calibration is one of those cases. A lens without obvious distortion usually does not need it. Consider it only when image distortion is clearly affecting recognition.
 
-Save every completed calibration result explicitly; otherwise, it will not be persisted. The bottom section of the Calibration Center also provides calibration guidance that can be viewed directly inside MXPNP.
+Confirm every calibration result and save it manually with **Save to Config**. The software does not save calibration data silently.
+
+Some functions are experimental. They are not guaranteed to work completely, and exploring them on your own is not recommended.
