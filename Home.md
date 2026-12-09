@@ -46,6 +46,7 @@ New to MXPNP?
 
 MXPNP is also an engineering project. These notes document selected design decisions, experiments, and lessons learned.
 
+- [SMT Rotation-Axis Angle Semantics](SMT-Rotation-Axis-Angle-Semantics)
 - Machine Architecture
 - Vision Architecture
 - Shared-Z Toolhead
