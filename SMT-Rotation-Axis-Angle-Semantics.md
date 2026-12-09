@@ -2,11 +2,11 @@ A coordinated move is doing what it is supposed to do when a slow rotary axis st
 
 This note records two planning changes made from that question, and the machine logs from 8 December 2026 that show what each one did. Both changes leave the G-code coordinated move in place. They change which angle the host asks for.
 
-<img alt="Before: a large nozzle rotation holds the coordinated XY move to the rotary axis" src="https://github.com/ttgiegi/MXPNP-Documentation-And-Engineering-Notes/wiki/raw/master/coordinated-slowdown.gif" width="720" />
+<img alt="Before: a large nozzle rotation holds the coordinated XY move to the rotary axis" src="https://raw.githubusercontent.com/wiki/ttgiegi/MXPNP-Documentation-And-Engineering-Notes/coordinated-slowdown.gif" width="720" />
 
 *Before. The nozzle still has a large rotation to make, and the XY travel in the same segment waits for it.*
 
-<img alt="After: the same class of travel without the extra nozzle rotation" src="https://github.com/ttgiegi/MXPNP-Documentation-And-Engineering-Notes/wiki/raw/master/optimized-motion.gif" width="720" />
+<img alt="After: the same class of travel without the extra nozzle rotation" src="https://raw.githubusercontent.com/wiki/ttgiegi/MXPNP-Documentation-And-Engineering-Notes/optimized-motion.gif" width="720" />
 
 *After. The extra rotation is gone, so the coordinated XY move is no longer paced by it.*
 
